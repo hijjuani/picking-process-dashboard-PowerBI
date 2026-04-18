@@ -273,4 +273,4 @@ Como líneas futuras se propone:
 
 ## 📝 Autor
 
-**Moyano, Juan Ignacio** — Curso Data Analytics, Comisión 53460
+**Moyano, Juan Ignacio**
